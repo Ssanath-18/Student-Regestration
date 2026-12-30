@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Student Registration Portal</h1>
+
+    
+
+    <div class="container">
+
+        <h2>Student Registration</h2>
+
+            <form id="studentForm" onsubmit="registerStudent(event)">
+            <label >Full Name</label>
+            <input type="text" id="name"  placeholder=" sanath singh">
+
+            <label>Email</label>
+            <input type="email" id="email" placeholder="test@gmail.com">
+
+            <label>Phone Number</label>
+            <input type="number" id="phone"  placeholder="92*******63">
+
+            <label>Select Domain</label>
+            <select id="domain" required>
+                <option value="">Select Domain</option>
+                <option>Full Stack</option>
+                <option>Data Analytics</option>
+                <option>AI/ML</option>
+            </select>
+
+            <label>College Name</label>
+            <input type="text" id="college" required placeholder="dy patil school of engineering">
+
+            <label>Course</label>
+            <input type="text" id="course" required placeholder="BE comp">
+
+            <label>CGPA</label>
+            <input type="number" id="cgpa" step="0.01" min="0" max="10" required placeholder="8">
+
+            <label>Upload Resume (PDF)</label>
+            <input type="file" id="resume" accept=".pdf,application/pdf" required placeholder="resume">
+
+            <button type="submit">Register</button>
+
+        </form>
+        <p id="result"></p>
+
+
+    </div>
+
+
+    
+
+    <div class="container">
+
+        <h2>Check Application Status</h2>
+
+        <input type="text" id="applicationId" placeholder="Enter Application ID">
+
+        <button onclick="checkStatus()">Check Status</button>
+
+
+    </div>
+    <p id="statusResult"></p>
+
+
+    <script src="./app.js"></script>
+</body>
+</html>

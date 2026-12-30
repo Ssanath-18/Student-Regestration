@@ -1,0 +1,63 @@
+
+body {
+    font-family: Arial;
+    background-color: rgb(245, 246, 246);
+}
+
+h1 {
+    text-align: center;
+    color: darkblue;
+}
+
+.container {
+    background-color: white;
+    width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: darkblue;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    margin-top: 15px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
+
+
+#result {
+    text-align: center;
+    color: green;
+    margin-top: 10px;
+}
+
+#statusResult {
+    background-color: white;
+    width: 500px;
+    margin: 20px auto;
+    padding: 20px;
+    color: darkblue;
+    font-family: Arial;
+
+}
